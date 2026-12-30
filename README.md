@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.**
 >
 > [Disclaimer](DISCLAIMER.md)
@@ -102,3 +106,12 @@ The 6 Oct desk dry run has no logged "prompt pasted at" time. Its first numbers 
 - the hours after 00:25 UTC: name them, or end the storm at 00:25. Not chosen.
 
 A storm GO that leaves one of the first three open has to name it. Fee for the long hold stays 200 and 300 sompi/gram. The cap stays 600.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
